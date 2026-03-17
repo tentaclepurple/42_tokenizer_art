@@ -11,7 +11,6 @@ PINATA_SECRET = os.getenv('PINATA_SECRET')
 
 def upload_to_pinata(image_path, metadata):
 
-    print("pinata key", PINATA_API_KEY)
     files = {'file': open(image_path, 'rb')}
     headers = {
         'pinata_api_key': PINATA_API_KEY,

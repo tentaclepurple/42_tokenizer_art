@@ -1,0 +1,9 @@
+[server]
+headless = true
+port = 8501
+address = "0.0.0.0"
+maxMessageSize = 200
+
+[browser]
+serverAddress = "143.47.47.253"
+gatherUsageStats = false
